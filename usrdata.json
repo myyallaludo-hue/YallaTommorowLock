@@ -160,6 +160,12 @@
         "key": "goldenkhan",
         "expirydate": "10-02-2027",
         "Allowoffline": false
+    },
+    {
+        "device_id": "5d42a21a88c638dd",
+        "key": "Ahmed007",
+        "expirydate": "10-02-2027",
+        "Allowoffline": false
     }
     
     
